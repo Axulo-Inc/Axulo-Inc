@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Thabang Alfred Motsoahae
 
 **Business Analyst | Data & BI Analyst | Tech Entrepreneur**  
-**Founder & CEO – Axulo Inc**
+**Founder & CEO – Axulo Technologies**
 
 I bring 5+ years of hands-on mining and operations experience into data analytics, business analysis, and technology, building practical, production-ready, execution-focused solutions that improve efficiency, safety, and decision-making in real-world environments.
 
