@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/axulo-logo.png" width="400"/>
+<img src="assets/axulo-logo.png" width="350"/>
 
 # 🚀 Axulo Technologies  
 ### *Axulo Inc. | Multi-Industry Technology Group*
@@ -8,6 +8,8 @@
 ### **Engineering Intelligent Systems for Mining, Aviation & Beyond**
 
 💠 **Built for Execution. Powered by Intelligence.**
+
+</div>
 
 ---
 
