@@ -107,8 +107,6 @@ axulo-inc/
 ├── axulo-labs/        # Research, experiments, and prototypes
 ├── axulo-infra/       # DevOps, CI/CD, cloud infrastructure
 └── axulo-docs/        # Documentation, standards, and architecture guides
-
-
 ---
 
 ## 🔍 Structure Philosophy
