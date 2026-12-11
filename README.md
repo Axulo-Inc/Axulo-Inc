@@ -21,7 +21,7 @@
 ---
 
 📧 **Axulotech@outlook.com**  
-🔗 [Founder – LinkedIn](https://www.linkedin.com/in/thabang-motsoahae-10272b96)  
+🔗 [Founder – LinkedIn](https://www.linkedin.com/in/thabang-motsoahae-pmp%C2%AE-10272b96/)  
 💻 [Founder – GitHub](https://github.com/ThabangMotsoahae)
 
 </div>
